@@ -1,0 +1,43 @@
+================================================
+  PUT NASA BATTERY .mat FILES IN THIS FOLDER
+================================================
+
+FILES NEEDED:
+  B0005.mat
+  B0006.mat
+  B0007.mat
+  B0018.mat
+
+HOW TO GET THEM:
+  1. Download zip from:
+     https://phm-datasets.s3.amazonaws.com/NASA/5.+Battery+Data+Set.zip
+
+  2. Extract the zip on your computer
+
+  3. Inside the extracted folder, find the .mat files:
+     - They are usually inside a subfolder like "BatteryAgingARC_25_26_27_28_P1/"
+     - or directly in the root
+
+  4. Copy B0005.mat, B0006.mat, B0007.mat, B0018.mat
+     into THIS folder (nasa_data/)
+
+  5. Then run:
+     python train_battery_model.py
+
+WHAT THESE FILES CONTAIN:
+  - Real Li-Ion battery discharge/charge cycles
+  - Capacity measurements per cycle (this IS the SoH data)
+  - Temperature readings
+  - Voltage & current time series
+  - Impedance measurements (battery damage indicator)
+
+  Battery B0005 → ~168 cycles until 70% SoH
+  Battery B0006 → ~168 cycles
+  Battery B0007 → ~168 cycles
+  Battery B0018 → ~132 cycles
+
+CITATION (put this in your project report):
+  B. Saha and K. Goebel (2007). "Battery Data Set",
+  NASA Prognostics Data Repository,
+  NASA Ames Research Center, Moffett Field, CA
+================================================

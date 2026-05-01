@@ -1,0 +1,5 @@
+source=NASA_PCOE_All_6_Folders
+samples=2858
+mae=2.467
+r2=0.9230
+features=total_cycles,total_km,age_days,avg_soc_min,avg_soc_max,fast_charge_ratio,avg_temperature,overcharge_count,deep_discharge_count
